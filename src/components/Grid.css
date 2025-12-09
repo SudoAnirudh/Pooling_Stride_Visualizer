@@ -1,0 +1,50 @@
+.grid-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.matrix {
+    display: grid;
+    gap: 2px;
+    background-color: var(--border-color);
+    padding: 2px;
+    border-radius: 4px;
+}
+
+.cell {
+    width: var(--grid-cell-size);
+    height: var(--grid-cell-size);
+    background-color: var(--input-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    position: relative;
+}
+
+.cell.padding {
+    background-color: #334155;
+    /* Lighter slate for padding */
+    color: #94a3b8;
+    border: 1px dashed #475569;
+}
+
+.cell.active {
+    z-index: 10;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.cell-value {
+    z-index: 2;
+}
+
+.cell-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
